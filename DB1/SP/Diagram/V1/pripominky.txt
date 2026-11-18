@@ -1,0 +1,25 @@
+Datový model není navržen dobře, k jeho akceptování mi brání následující připomínky.
+
+Prosím, do nové verze diagramu schématu relační databáze zapracujte tyto změny či připomínky:
+
+1. Počet tabulek
+
+* tabulek je dost, ale chybí mi tabulka SEZONA.
+
+2. Vazby
+
+* potom tabulka VELKA_CENA bude rozkladovou tabulkou mezi tabulkami SEZONA a OKRUH.
+* potom tabulka ANGAZMA bude rozkladovou tabulkou mezi SEZONA, JEZDEC a TYM.
+* výsledek velké ceny může být spojen s jezdcem, protože by šlo zaznamenat výsledek jezdce, který danou velkou cenu vůbec nejel.
+
+3. Integritní omezení
+
+* budu kontrolovat až u nové verze
+
+4. Datové typy
+
+* budu kontrolovat až u nové verze
+
+5. 3NF
+
+* budu kontrolovat až u nové verze
