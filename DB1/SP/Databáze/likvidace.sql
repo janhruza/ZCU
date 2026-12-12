@@ -1,0 +1,1 @@
+DROP DATABASE IF EXISTS f1_championship;
