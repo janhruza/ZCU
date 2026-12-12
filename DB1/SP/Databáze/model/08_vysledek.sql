@@ -4,7 +4,7 @@ CREATE TABLE vysledek (
     velka_cena_id INT NOT NULL,
     angazma_id INT NOT NULL,
     pozice TINYINT,
-    body DECIMAL(4, 1) NOT NULL,
+    body DECIMAL(4, 1) NOT NULL DEFAULT 0.0,
     status_id TINYINT NOT NULL,
     PRIMARY KEY (velka_cena_id, angazma_id),
     CONSTRAINT uq_vys_pozice UNIQUE(velka_cena_id, pozice),

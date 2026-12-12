@@ -1,7 +1,7 @@
 USE f1_championship;
 
 CREATE TABLE velka_cena (
-    velka_cena_id INT PRIMARY KEY,
+    velka_cena_id INT PRIMARY KEY AUTO_INCREMENT,
     nazev VARCHAR(100) NOT NULL,
     datum DATE NOT NULL,
     rok_sezony SMALLINT NOT NULL,

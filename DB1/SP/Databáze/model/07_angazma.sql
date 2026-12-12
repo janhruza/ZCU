@@ -1,7 +1,7 @@
 USE f1_championship;
 
 CREATE TABLE angazma (
-    angazma_id INT PRIMARY KEY NOT NULL,
+    angazma_id INT PRIMARY KEY AUTO_INCREMENT NOT NULL,
     rok_sezony SMALLINT NOT NULL,
     startovni_cislo SMALLINT NOT NULL,
     tym_id INT NOT NULL,
