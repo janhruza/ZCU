@@ -1,5 +1,6 @@
 USE f1_championship;
 
+-- tabulka velkých cen (závodů) v jednotlivých sezónách
 CREATE TABLE velka_cena (
     velka_cena_id INT PRIMARY KEY AUTO_INCREMENT,
     nazev VARCHAR(100) NOT NULL,

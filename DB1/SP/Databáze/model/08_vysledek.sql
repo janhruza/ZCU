@@ -1,5 +1,6 @@
 USE f1_championship;
 
+-- tabulka výsledků angažmá v jednotlivých závodech
 CREATE TABLE vysledek (
     velka_cena_id INT NOT NULL,
     angazma_id INT NOT NULL,

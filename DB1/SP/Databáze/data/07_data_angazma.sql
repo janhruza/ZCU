@@ -1,5 +1,6 @@
 USE f1_championship;
 
+-- testovací data: angažmá jezdců v týmech
 INSERT INTO angazma (angazma_id, rok_sezony, startovni_cislo, tym_id) VALUES
 (1, 2025, 1, 1),
 (2, 2025, 2, 1),

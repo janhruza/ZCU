@@ -1,5 +1,6 @@
 USE f1_championship;
 
+-- tabulka okruhů
 CREATE TABLE okruh (
   okruh_id INT PRIMARY KEY AUTO_INCREMENT NOT NULL,
   nazev VARCHAR(100) NOT NULL,

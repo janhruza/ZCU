@@ -1,5 +1,6 @@
 USE f1_championship;
 
+-- tabulka jezdců
 CREATE TABLE jezdec (
     startovni_cislo SMALLINT PRIMARY KEY,
     jmeno VARCHAR(50) NOT NULL,

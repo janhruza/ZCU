@@ -37,3 +37,6 @@ INSERT INTO vysledek (velka_cena_id, angazma_id, pozice, body, status_id) VALUES
 (6, 6, 1, 25.0, 1),
 (6, 7, 3, 15.0, 1),
 (6, 8, 2, 18.0, 1);
+
+-- NULL na třetí pozici znamená,
+-- že jezdec závod nedokončil

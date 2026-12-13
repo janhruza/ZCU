@@ -1,5 +1,6 @@
 USE f1_championship;
 
+-- tabulka týmů
 CREATE TABLE tym (
     tym_id INT PRIMARY KEY AUTO_INCREMENT,
     nazev VARCHAR(100) NOT NULL,

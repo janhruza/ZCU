@@ -1,5 +1,6 @@
 USE f1_championship;
 
+-- tabulka angažmá: jezdec za daný tým v dané sezóně
 CREATE TABLE angazma (
     angazma_id INT PRIMARY KEY AUTO_INCREMENT NOT NULL,
     rok_sezony SMALLINT NOT NULL,
